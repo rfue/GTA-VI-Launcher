@@ -36,7 +36,7 @@ Once automatic updates are implemented, pressing **Ctrl + X** will check for the
 - [✓] Initial encrypted handshake reception
 - [✓] Network privacy protection
 - [✓] Quick application reload
-- [✕] Automatic launcher updates
+- [✓] Automatic launcher updates
 - [✕] PPR authentication
 - [✕] Verified PS5 pairing
 - [✕] Game data transfer and extraction
