@@ -15,14 +15,14 @@ kryo Launcher is an experimental Windows application developed in C# and WPF. Th
 
 ## Development Progress
 
-- [x] Launcher interface
-- [x] PS5 network discovery
-- [x] TCP connection
-- [x] Initial encrypted handshake reception
-- [ ] PPR authentication
-- [ ] Verified PS5 pairing
-- [ ] Game data transfer and extraction
-- [ ] PC game compatibility
+- [✓] Launcher interface
+- [✓] PS5 network discovery
+- [✓] TCP connection
+- [✓] Initial encrypted handshake reception
+- [✖] PPR authentication
+- [✖] Verified PS5 pairing
+- [✖] Game data transfer and extraction
+- [✖] PC game compatibility
 
 ## Requirements
 
