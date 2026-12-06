@@ -1,10 +1,10 @@
-# KRYO Launcher
+# Kryo Launcher
 
 > Experimental PS5-to-PC connectivity and compatibility project.
 
 ## Overview
 
-KRYO Launcher is an experimental Windows application developed in C# and WPF. The project's long-term goal is to explore PS5 connectivity, game data transfer, and potential PC compatibility for Grand Theft Auto VI.
+kryo Launcher is an experimental Windows application developed in C# and WPF. The project's long-term goal is to explore PS5 connectivity, game data transfer, and potential PC compatibility for Grand Theft Auto VI.
 
 ## Features
 
@@ -38,4 +38,4 @@ Authenticated pairing remains incomplete. Game extraction and native PC executio
 
 ## Disclaimer
 
-KRYO Launcher is an independent, unofficial research project and is not affiliated with Sony Interactive Entertainment, Rockstar Games, or Take-Two Interactive. No copyrighted game files or proprietary authentication keys are distributed with this project.
+kryo Launcher is an independent, unofficial research project and is not affiliated with Sony Interactive Entertainment, Rockstar Games, or Take-Two Interactive. No copyrighted game files or proprietary authentication keys are distributed with this project.
