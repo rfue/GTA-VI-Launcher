@@ -4,7 +4,7 @@
 
 ## Overview
 
-kryo Launcher is an experimental Windows application developed in C# and WPF. The project's long-term goal is to explore PS5 connectivity, game data transfer, and potential PC compatibility for Grand Theft Auto VI.
+Kryo Launcher is an experimental Windows application developed in C# and WPF. The project's long-term goal is to explore PS5 connectivity, game data transfer, and potential PC compatibility for Grand Theft Auto VI.
 
 ## Features
 
@@ -12,6 +12,21 @@ kryo Launcher is an experimental Windows application developed in C# and WPF. Th
 - Automatic PS5 discovery over the local network
 - TCP connection and initial handshake processing
 - Experimental PS5 Data Transfer integration
+- Quick application reload using Ctrl + X
+- Planned automatic updates through GitHub Releases
+- Dynamic local network discovery with privacy protection
+
+## Keyboard Shortcuts
+
+| Shortcut | Function |
+|---|---|
+| Ctrl + X | Reload the launcher and check for the newest version once automatic updates are implemented |
+
+## Downloads & Updates
+
+Download the latest available version from the [GitHub Releases](https://github.com/rfue/GTA-VI-Launcher/releases) page.
+
+Once automatic updates are implemented, pressing **Ctrl + X** will check for the newest release, download available updates, and restart the launcher.
 
 ## Development Progress
 
@@ -19,6 +34,9 @@ kryo Launcher is an experimental Windows application developed in C# and WPF. Th
 - [✓] PS5 network discovery
 - [✓] TCP connection
 - [✓] Initial encrypted handshake reception
+- [✓] Network privacy protection
+- [✓] Quick application reload
+- [✕] Automatic launcher updates
 - [✕] PPR authentication
 - [✕] Verified PS5 pairing
 - [✕] Game data transfer and extraction
@@ -29,6 +47,7 @@ kryo Launcher is an experimental Windows application developed in C# and WPF. Th
 - Windows PC
 - PlayStation 5
 - Both devices connected to the same local network
+- Internet connection for automatic updates when available
 
 ## Project Status
 
@@ -38,4 +57,4 @@ Authenticated pairing remains incomplete. Game extraction and native PC executio
 
 ## Disclaimer
 
-kryo Launcher is an independent, unofficial research project and is not affiliated with Sony Interactive Entertainment, Rockstar Games, or Take-Two Interactive. No copyrighted game files or proprietary authentication keys are distributed with this project.
+Kryo Launcher is an independent, unofficial research project and is not affiliated with Sony Interactive Entertainment, Rockstar Games, or Take-Two Interactive. No copyrighted game files or proprietary authentication keys are distributed with this project.
